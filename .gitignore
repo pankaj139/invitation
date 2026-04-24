@@ -1,0 +1,6 @@
+.DS_Store
+.specstory/
+.vscode/
+.vercel/
+node_modules/
+Archive.zip

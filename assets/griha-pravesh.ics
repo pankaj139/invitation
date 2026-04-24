@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//GrihaPravesh//Invitation//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:griha-pravesh-20260430@manish-ritika-grihapravesh.netlify.app
+DTSTAMP:20260201T000000Z
+DTSTART:20260430T044500Z
+DTEND:20260430T103000Z
+SUMMARY:Griha Pravesh - Ritika and Manish Khandelwal
+LOCATION:D - 144\, Parsavnath Narayan City\, Hajiyawala\, Sanganer\, Jaipur 302015\, India
+DESCRIPTION:Housewarming celebration. Shubh Muhurat at 10:15 AM IST.\n\nGoogle Maps: https://goo.gl/maps/YEYxXTPa5citHDJ26\n\nInvitation: https://manish-ritika-grihapravesh.netlify.app/
+URL:https://manish-ritika-grihapravesh.netlify.app/
+END:VEVENT
+END:VCALENDAR
